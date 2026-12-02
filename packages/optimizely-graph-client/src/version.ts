@@ -1,1 +1,1 @@
-export default {"version":"5.4.1"}
+export default {"version":"5.4.2"}
