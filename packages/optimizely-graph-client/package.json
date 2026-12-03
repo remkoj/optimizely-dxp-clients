@@ -59,7 +59,7 @@
   "devDependencies": {
     "@hey-api/openapi-ts": "^0.99.0",
     "@remkoj/hey-api-wrapper": "workspace:6.0.0-rc.6",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "typescript": "^6.0.3"
   },
   "dependencies": {

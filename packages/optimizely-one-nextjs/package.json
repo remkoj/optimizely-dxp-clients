@@ -58,8 +58,8 @@
   },
   "devDependencies": {
     "@remkoj/optimizely-graph-client": "workspace:6.0.0-rc.6",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
     "next": "^16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -72,8 +72,8 @@
   },
   "dependencies": {
     "@fastify/deepmerge": "^3.2.4",
-    "@optiaxiom/icons": "^1.12.0",
-    "@optiaxiom/react": "^3.6.1",
+    "@optiaxiom/icons": "^1.14.0",
+    "@optiaxiom/react": "^3.7.2",
     "@optimizely/optimizely-sdk": "^6.7.1",
     "@optimizely/react-sdk": "^4.3.1",
     "@remkoj/optimizely-graph-client": "6.0.0-rc.6",

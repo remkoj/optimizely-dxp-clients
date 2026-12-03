@@ -26,10 +26,10 @@
   },
   "dependencies": {
     "@remkoj/hey-api-wrapper": "6.0.0-rc.6",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "dotenv": "^18.0.10",
     "dotenv-expand": "^13.0.0",
-    "glob": "^14.0.6",
+    "glob": "^14.0.7",
     "openapi-types": "^12.1.3",
     "openapi-typescript-codegen": "^0.31.0",
     "typescript": "^6.0.3"
